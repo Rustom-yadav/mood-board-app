@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+
+# Build / output
+dist/
+build/
+*.local
+
+# Environment and secrets
+.env
+.env.local
+.env.*.local
+
+# Logs and debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editor / IDE
+.idea/
+*.swp
+*.swo
+*~
+
+# Optional: uncomment if you use a bundler cache
+.parcel-cache/
+.vite/
+.cache/
